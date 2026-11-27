@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="General employment application for Apana's Company Limited.">
+  <title>Careers | Apana's Company Limited</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f3f6fb;
+      color: #263238;
+      line-height: 1.6;
+    }
+    header {
+      background: #123c69;
+      color: white;
+      text-align: center;
+      padding: 34px 18px;
+    }
+    header h1 { margin: 0 0 6px; font-size: 28px; }
+    header p { margin: 0; color: #e5edf7; }
+    main {
+      width: min(92%, 720px);
+      margin: 32px auto;
+      background: white;
+      padding: 28px;
+      border-radius: 14px;
+      box-shadow: 0 5px 22px rgba(20, 45, 80, 0.09);
+    }
+    h2 { color: #123c69; margin-top: 0; }
+    .intro { color: #52616b; }
+    form { margin-top: 24px; }
+    .field { margin-bottom: 17px; }
+    label {
+      display: block;
+      margin-bottom: 6px;
+      font-weight: 700;
+      color: #263b50;
+    }
+    input, select, textarea {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid #cbd5df;
+      border-radius: 8px;
+      font: inherit;
+      background: white;
+    }
+    input:focus, select:focus, textarea:focus {
+      outline: 2px solid #8bb8e8;
+      border-color: #2874a6;
+    }
+    textarea { min-height: 110px; resize: vertical; }
+    .consent {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-weight: 400;
+      color: #52616b;
+    }
+    .consent input { width: auto; margin-top: 6px; }
+    button {
+      width: 100%;
+      border: 0;
+      border-radius: 8px;
+      padding: 14px 18px;
+      background: #123c69;
+      color: white;
+      font-size: 16px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    button:hover { background: #2874a6; }
+    .privacy {
+      margin-top: 18px;
+      font-size: 13px;
+      color: #65727c;
+    }
+    footer {
+      text-align: center;
+      padding: 0 16px 28px;
+      color: #65727c;
+      font-size: 13px;
+    }
+    @media (max-width: 480px) {
+      main { padding: 21px; margin: 20px auto; }
+      header h1 { font-size: 23px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Apana's Company Limited</h1>
+    <p>Employment Application</p>
+  </header>
+
+  <main>
+    <h2>Apply for an Opportunity</h2>
+    <p class="intro">
+      Thank you for your interest in working with Apana's Company Limited.
+      Complete the form below. Please provide accurate information.
+      Submitting this form does not guarantee employment.
+    </p>
+
+    <form action="https://formsubmit.co/joshuaapana85@gmail.com" method="POST">
+      <input type="hidden" name="_subject" value="New job application - Apana's Company Limited">
+      <input type="hidden" name="_template" value="table">
+      <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+
+      <div class="field">
+        <label for="fullname">Full name *</label>
+        <input id="fullname" type="text" name="Full name" autocomplete="name" required>
+      </div>
+
+      <div class="field">
+        <label for="phone">Phone number *</label>
+        <input id="phone" type="tel" name="Phone number" autocomplete="tel" required>
+      </div>
+
+      <div class="field">
+        <label for="email">Email address *</label>
+        <input id="email" type="email" name="email" autocomplete="email" required>
+      </div>
+
+      <div class="field">
+        <label for="location">Town or city *</label>
+        <input id="location" type="text" name="Town or city" autocomplete="address-level2" required>
+      </div>
+
+      <div class="field">
+        <label for="position">Position you are interested in *</label>
+        <input id="position" type="text" name="Position interested in" placeholder="Enter the type of work you are seeking" required>
+      </div>
+
+      <div class="field">
+        <label for="education">Highest educational qualification *</label>
+        <select id="education" name="Highest educational qualification" required>
+          <option value="">Choose one</option>
+          <option>Basic education</option>
+          <option>SHS / Senior High School</option>
+          <option>Certificate</option>
+          <option>Diploma</option>
+          <option>Degree</option>
+          <option>Other</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="experience">Work experience</label>
+        <textarea id="experience" name="Work experience" placeholder="Briefly describe any relevant work experience. If you have none, write 'No previous experience'."></textarea>
+      </div>
+
+      <div class="field">
+        <label for="skills">Skills and abilities *</label>
+        <textarea id="skills" name="Skills and abilities" required></textarea>
+      </div>
+
+      <div class="field">
+        <label for="reason">Why would you like to work with us? *</label>
+        <textarea id="reason" name="Reason for applying" required></textarea>
+      </div>
+
+      <div class="field">
+        <label class="consent">
+          <input type="checkbox" name="Consent to be contacted" value="Yes" required>
+          <span>I agree that the information I submit may be used to review this application and contact me about it.</span>
+        </label>
+      </div>
+
+      <button type="submit">Submit Application</button>
+    </form>
+
+    <p class="privacy">
+      Please do not enter passwords, bank details, or identity document numbers in this form.
+      Only submit information needed for your application.
+    </p>
+  </main>
+
+  <footer>
+    &copy; 2026 Apana's Company Limited
+  </footer>
+</body>
+</html>
